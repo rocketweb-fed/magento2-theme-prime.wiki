@@ -11,17 +11,17 @@ To add flexbox model to an element add class `.flex` or use `.flex-set()` mixin 
 To specify column width add class `.flex-<width>` to the children elements, eg. flex-25
 
 See the reference table below for available classes, mixins and values.
-Class | Mixin | Mixin values | Comment
------ | ----- | ------------ | -------
-.flex | .flex-set() | flex* / inline-flex | Sets flex layout
-.flex-item | | | Sets children as flex items
-.flex-wrap | .flex-wrap() | wrap* / nowrap / wrap-reverse | Sets flex wrap property
-.flex-row | .flex-direction(@direction: row) |  column / row* / row-reverse / column-reverse | Sets flex direction property
-.flex-50 | .flex-basis(@width: 50%) | auto / `<length>` | Sets width of colum to 50%
-.flex-33 | .flex-basis(@width: 33%) | auto / `<length>` | Sets width of colum to 33%
-.flex-25 | .flex-basis(@width: 25%) | auto / `<length>` | Sets width of colum to 25%
-&nbsp; | .flex-align(@position: center) | flex-start / flex-end / center* / baseline / stretch | Aligns items vertically
-&nbsp; | .flex-justify(@position) | flex-start / flex-end / center / space-between / space around / space-evenly | Aligns items horizontally
+| Class | Mixin | Mixin values | Comment |
+| ----- | ----- | ------------ | ------- |
+| .flex | .flex-set() | flex* \| inline-flex | Sets flex layout |
+| .flex-item | | | Sets children as flex items |
+| .flex-wrap | .flex-wrap() | wrap* \| nowrap \| wrap-reverse | Sets flex wrap property |
+| .flex-row | .flex-direction(@direction: row) |  column / row* / row-reverse / column-reverse | Sets flex direction property |
+| .flex-50 | .flex-basis(@width: 50%) | auto / `<length>` | Sets width of colum to 50% |
+| .flex-33 | .flex-basis(@width: 33%) | auto / `<length>` | Sets width of colum to 33% |
+| .flex-25 | .flex-basis(@width: 25%) | auto / `<length>` | Sets width of colum to 25% |
+| &nbsp; | .flex-align(@position: center) | flex-start / flex-end / center* / baseline / stretch | Aligns items vertically |
+| &nbsp; | .flex-justify(@position) | flex-start / flex-end / center / space-between / space around / space-evenly | Aligns items horizontally |
 
 `*` - default value (can be omitted)
 
