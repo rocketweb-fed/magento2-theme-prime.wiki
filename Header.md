@@ -5,6 +5,9 @@ We've made significant customizations in the header area, namely:
 - added sticky header functionality 
 - included additional promo block
 
+![Header](images/header-blocks.png)
+
+
 ## Layout modifications
 Here are some things you can easily customize using layout declarations. All of the below modifications should be done in your theme's `Magento_Theme/layout/default.xml` file.
 
