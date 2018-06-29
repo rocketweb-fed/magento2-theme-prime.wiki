@@ -17,7 +17,7 @@ To start customizing your store front you'll need to create a custom theme that 
 > Replace `<Vendor>` and `<theme>` with your respective values throughout this documentation.
 
 2. Create registration.php
-```
+```php
 <?php
 \Magento\Framework\Component\ComponentRegistrar::register(
     \Magento\Framework\Component\ComponentRegistrar::THEME,
@@ -26,7 +26,7 @@ To start customizing your store front you'll need to create a custom theme that 
 );
 ```
 3. Create theme.xml 
-```
+```xml
 <theme xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Config/etc/theme.xsd">
     <title>RocketWeb Rogers</title>
     <parent>RocketWeb/prime</parent>
@@ -37,21 +37,21 @@ To start customizing your store front you'll need to create a custom theme that 
 ```
 4. Copy `media/preview.png` from `vendor/rocketweb/theme-frontend-prime` to your your theme. Replace thumbnail image if necessary.
 5. Create `web/css/<theme>.less` and a sample ruleset for testing eg. 
-```
+```css
 body {
   background: red;
 }
 ```
 Use this file for importing stylesheet partials eg. `@import 'sub/partial.less`
 To have access to Magento UI library mixins and variables in your stylesheet you'll need to import 3 files:
-```
+```css
 // Magento UI library
 @import 'source/lib/_lib.less';
 @import 'source/_theme.less';
 @import 'source/lib/_responsive.less';
 ```
 6. Create `Magento_Theme/layout/default_head_blocks.xml` and include your external and internal assets eg.
-```
+```xml
 <?xml version="1.0"?>
 <page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
     <head>
