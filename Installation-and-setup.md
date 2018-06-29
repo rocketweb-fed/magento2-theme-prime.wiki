@@ -36,19 +36,29 @@ To start customizing your store front you'll need to create a custom theme that 
 </theme>
 ```
 4. Copy `media/preview.png` from `vendor/rocketweb/theme-frontend-prime` to your your theme. Replace thumbnail image if necessary.
-5. Create `web/css/<theme>.less` and a sample ruleset for testing eg. 
+5. Create `web/css/<theme>.less` and add the following content:
+
+```css
+/* Import Magento UI Library */
+@import 'source/lib/_lib.less';
+@import 'source/lib/_responsive.less';
+@import 'source/_theme.less';
+
+/* Import Prime library variables and mixins */
+@import 'prime/_variables.less';
+@import 'prime/_mixins.less';
+
+/**
+ * Insert your custom assets below this line
+ * ----------------------------------------- *
+ */
+```
+The imports give you access to Magento UI library mixins and variables. You can insert custom styles below the last comment eg. `@import 'sub/partial.less`
+> For testing purposes you can also create a partial file, add a sample ruleset for testing and import it in `<theme>.less`.
 ```css
 body {
   background: red;
 }
-```
-Use this file for importing stylesheet partials eg. `@import 'sub/partial.less`
-To have access to Magento UI library mixins and variables in your stylesheet you'll need to import 3 files:
-```css
-// Magento UI library
-@import 'source/lib/_lib.less';
-@import 'source/_theme.less';
-@import 'source/lib/_responsive.less';
 ```
 6. Create `Magento_Theme/layout/default_head_blocks.xml` and include your external and internal assets eg.
 ```xml
