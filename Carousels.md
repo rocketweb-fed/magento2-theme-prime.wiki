@@ -1,0 +1,48 @@
+Product and banner carousel functionality in Prime is built around [WeltPixel_OwlCarouselSlider](https://www.weltpixel.com/owl-carousel-and-slider.html) module which has been extended to allow for use of alternative carousel script - OwlCarousel has been replaced with [Slick](http://kenwheeler.github.io/slick/) which offers similar configuration options but is faster.  
+
+> Note: WelPixel_OwnCarouselSlider module needs to be installed on the project in order to use carousel functionality. There are free and paid versions of the module available. See developer page for more info: https://www.weltpixel.com/owl-carousel-and-slider.html
+
+There are two types of carousels available that come with the extension:
+- product sliders
+- custom sliders
+
+## Product sliders
+Product sliders are used to display various collections of products in a form of a carousel based on their attributes. There are a couple of default sliders available:
+- New Products (type: `new_products`)
+- Best Sell Products (type: `bestsell_products`)
+- Sale Products (type: `sell_products`)
+- Recently Viewed Products (type: `recently_viewed`)
+- Related Products (type: `related_products`)
+- Upsell Products (type: `upsell_products`)
+- Cross-sell Products (type: `crosssel_products`)
+
+---
+### Include sliders
+
+You can include any of the above product sliders on any page as widgets or  layout blocks. 
+
+To include a widget on a CMS page or static block use the following snippet:
+``` 
+{{widget type="WeltPixel\OwlCarouselSlider\Block\Slider\Products" products_type="new_products"}}
+```
+
+To include product slider on any page via layout blocks use the following snippet:
+```xml
+<block class="WeltPixel\OwlCarouselSlider\Block\Slider\Products" name="slider.products.new">
+    <arguments>
+        <argument name="products_type" xsi:type="string">new_products</argument>
+    </arguments>
+</block>
+```
+
+> Replace `products_type` attribute value with appropriate product type from the above list. 
+
+---
+### Slider configuration
+
+Various sliders parameters, such as which elements to show/hide, number of items, autoplay, loop, responsive settings etc. can be configured in the admin. Setting can be found in `admin > Configuration > WeltPixel > Owl Carousel and Slider`
+
+---
+### Templates
+Template file for product slider carousels can be found in: `WeltPixel_OwlCarouselSlider/templates/product/list/items.phtml`
+
