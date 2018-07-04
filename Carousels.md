@@ -7,7 +7,10 @@ There are two types of carousels available that come with the extension:
 - custom sliders
 
 ## Product sliders
-Product sliders are used to display various collections of products in a form of a carousel based on their attributes. There are a couple of default sliders available:
+Product sliders are used to display various collections of products in a form of a carousel based on their attributes. 
+![Product slider](images/product_slider.png)
+
+There are a couple of default sliders available:
 - New Products (type: `new_products`)
 - Best Sell Products (type: `bestsell_products`)
 - Sale Products (type: `sell_products`)
@@ -41,8 +44,40 @@ To include product slider on any page via layout blocks use the following snippe
 ### Slider configuration
 
 Various sliders parameters, such as which elements to show/hide, number of items, autoplay, loop, responsive settings etc. can be configured in the admin. Setting can be found in `admin > Configuration > WeltPixel > Owl Carousel and Slider`
+![Product slider configuration](images/product_sliders_config.png)
 
 ---
 ### Templates
 Template file for product slider carousels can be found in: `WeltPixel_OwlCarouselSlider/templates/product/list/items.phtml`
 
+## Custom sliders
+Custom sliders allow admins to create banner carousels with user interactive elements (headings, buttons). 
+![Custom slider](images/custom_slider.png)
+
+---
+### Include sliders
+
+You can include custom slider on any page as a widget or layout block. 
+
+To include a widget on a CMS page or static block use the following snippet:
+``` 
+{{widget type="WeltPixel\OwlCarouselSlider\Block\Slider\Custom" slider_id="1"}}
+```
+
+To include custom slider on any page via layout blocks use the following snippet:
+```xml
+<block class="WeltPixel\OwlCarouselSlider\Block\Slider\Custom" name="homepage.carousel">
+    <arguments>
+        <argument name="slider_id" xsi:type="string">1</argument>
+    </arguments>
+</block>
+```
+
+---
+### Slider configuration
+Various sliders parameters, such as which elements to show/hide, number of items, autoplay, loop, responsive settings etc. can be configured in the admin and customized for each slider. To edit slider parameters go to `admin > Content > Custom Sliders` and add a new slider or edit an existing one.
+![Custom slider configuration](images/custom_slider_config.png)
+
+---
+### Templates
+Template file for product slider carousels can be found in: `WeltPixel_OwlCarouselSlider/templates/sliders/custom.phtml`
