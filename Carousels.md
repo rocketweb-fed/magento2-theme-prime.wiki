@@ -54,6 +54,8 @@ Template file for product slider carousels can be found in: `WeltPixel_OwlCarous
 Custom sliders allow admins to create banner carousels with user interactive elements (headings, buttons). 
 ![Custom slider](images/custom_slider.png)
 
+You can create unlimited number of custom banner sliders and place them anywhere on the site. To create a new slider go to `admin > Content > Custom Sliders` and click Add New button. Once you create a slider you'll need to populate it with individual banners. You can create new banners in `admin > Content > Custom Slider Banners`.
+
 ---
 ### Include sliders
 
