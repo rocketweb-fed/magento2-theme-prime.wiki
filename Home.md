@@ -5,6 +5,12 @@ This documentation is meant for front-end developers who want to use RW Prime as
 Please refer to links in sidebar navigation for further reading.
 
 ## Changes
+Version 1.0.5
+- Added rwSlider jQuery widget that can used to initialize Slick based product and banner carousels
+- Refactored Magento's Product List widget to utilize rwSlider
+- Refactored product and banner carousels to utilize rwSlider (requires Weltpixel_OwlCarouselSlider module)
+- Carousel styling improvements
+
 Version 1.0.4
 - New CSS grid layout and flexbox utilities
 - Lazy loading product images on product listing pages (can be enabled/disabled via layout)
