@@ -95,8 +95,8 @@ To initialize a slider widget use standard Magento initialization methods using 
 data-mage-init='{"rwSlider" : {
     "total": 8,
     "type": 'banner-slider',
-    "sliderConfig": { ... }, // Slider config json object
-    "breakpoints": { ... }, // Breakpoint config json object
+    "sliderConfig": { ... }, 
+    "breakpoints": { ... }
 }}'
 ```
 
@@ -107,8 +107,8 @@ data-mage-init='{"rwSlider" : {
     "[data-slider='products']": {
         "RocketWeb_UiCore/js/rw-slider": {
             "total": 8,
-            "sliderConfig": { ... }, // Slider config json object
-            "breakpoints": { ... } // Breakpoint config json object
+            "sliderConfig": { ... },
+            "breakpoints": { ... } 
         }
     }
 }
