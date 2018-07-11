@@ -83,3 +83,37 @@ Various sliders parameters, such as which elements to show/hide, number of items
 ---
 ### Templates
 Template file for product slider carousels can be found in: `WeltPixel_OwlCarouselSlider/templates/sliders/custom.phtml`
+
+## rwSlider jQuery widget
+rwSlider widgets allows to convert any collection of products or banners into an interactive slider. 
+
+---
+### Initialization 
+To initialize a slider widget use standard Magento initialization methods using either imperative or declarative notation. Below is an example of a declarative notation using:
+- _data-mage-init_ attribute
+```json
+data-mage-init='{"rwSlider" : {
+    "total": 8,
+    "type": 'banner-slider',
+    "sliderConfig": { ... }, // Slider config json object
+    "breakpoints": { ... }, // Breakpoint config json object
+}}'
+```
+
+- _text/x-magento-init_ script type
+```json
+<script type="text/x-magento-init">
+{
+    "[data-slider='products']": {
+        "RocketWeb_UiCore/js/rw-slider": {
+            "total": 8,
+            "sliderConfig": { ... }, // Slider config json object
+            "breakpoints": { ... } // Breakpoint config json object
+        }
+    }
+}
+</script>
+```
+
+### Declaration
+Widget is declared in RocketWeb_UiCore module in `web/js/rw-slider.js`. It can extended or overriden for additional functionality.
