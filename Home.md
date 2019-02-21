@@ -5,6 +5,12 @@ This documentation is meant for front-end developers who want to use RW Prime as
 Please refer to links in sidebar navigation for further reading.
 
 ## Changes
+Version 1.1.0
+- Major CSS and JS refactoring
+- Added component-based LESS file structure
+- Refactor logic related to sticky header, lazyloader, product slider, layered navigation etc.
+- Linted CSS and JS
+
 Version 1.0.5
 - Added rwSlider jQuery widget that can used to initialize Slick based product and banner carousels
 - Refactored Magento's Product List widget to utilize rwSlider
