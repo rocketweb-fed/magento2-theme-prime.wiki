@@ -13,7 +13,7 @@ Here are some things you can easily customize using layout declarations. All of 
 
 ### Change header containers classes
 ```xml
-<referenceContainer name="header-wrapper.logo" htmlClass="flex-item flex logo-wrapper custom-class"/>
+<referenceContainer name="header.logo" htmlClass="flex-item flex logo-container custom-class"/>
 ```
 
 ### Add links to Account dropdown

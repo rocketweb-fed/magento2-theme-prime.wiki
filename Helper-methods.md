@@ -1,4 +1,4 @@
-RocketWeb_UiCore module comes with a set of helper methods that can be utilized to facilitate gatting common catalog or user data. 
+RocketWeb_UiCore module comes with a set of helper methods that can be utilized to facilitate getting common catalog or user data. 
 
 To use a helper include it in your template file, eg.:
 ```php
