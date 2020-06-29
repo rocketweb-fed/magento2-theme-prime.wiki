@@ -7,6 +7,8 @@ Theme comes bundled with two modules: UiCore and CheckoutEnhancement. You'll nee
 ```
 $ bin/magento module:enable RocketWeb_UiCore
 $ bin/magento module:enable RocketWeb_CheckoutEnhancement
+$ bin/magento module:enable Staempfli_ImageResizer
+$ bin/magento module:enable Magefan_Blog
 $ bin/magento setup:upgrade
 ```
 To test if the theme has been installed correctly you can go to **Admin > Content > Design > Themes**. You should see RocketWeb/prime as one of the available themes.
@@ -57,3 +59,10 @@ To start customizing your store front you'll need to create a custom theme that 
 8. Go to store front and refresh. You should see the new theme in effect. 
 
 > Make sure to setup tools for your front-end workflow (grunt, gulp). We recommend our [Magento 2 gulpfile](https://github.com/rocketweb-fed/magento2-gulpfile) or [Frontools by Snowdog](https://github.com/SnowdogApps/magento2-frontools)
+
+## Supported modules
+
+RW Prime is compatible with the following third-party modules that we highly recommend to install to take full advantage of the theme features:
+
+* [WeltPixel_OwlCarouselSlider](https://www.weltpixel.com/resources/OWLCarouselSlider/User-Guide-WeltPixel-Banner-Slider-OWL-Carousel-Magento2.html)
+* [Magefan_Blog](https://magefan.com/magento2-blog-extension) (comes packaged with Prime)

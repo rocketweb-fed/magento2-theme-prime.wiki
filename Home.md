@@ -5,6 +5,20 @@ This documentation is meant for front-end developers who want to use RW Prime as
 Please refer to links in sidebar navigation for further reading.
 
 ## Changes
+Version 1.1.4
+- Include Magefan_Blog as theme dependency
+
+Version 1.1.3
+- Added various fixes and optimizations
+
+Version 1.1.2
+- Optimize CSS by preloading hp, pdp, plp core stylesheets and async loading main css files (styles-m.css, styles-l.css)
+
+Version 1.1.1
+- Added lazysizes plugins to support lazy loading of scripts, widgets, stylesheets and background images
+- Include image resizing helper 
+- Improve carousel and product sliders
+
 Version 1.1.0
 - Major CSS and JS refactoring
 - Added component-based LESS file structure
