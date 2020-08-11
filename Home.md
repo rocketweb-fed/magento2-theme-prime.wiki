@@ -4,7 +4,11 @@ This documentation is meant for front-end developers who want to use RW Prime as
 
 Please refer to links in sidebar navigation for further reading.
 
-## Changes
+## Changes 
+Version 1.1.5
+- Add custom logo and fix logo position on desktops and mobile
+- Include manifest and favicons / mobile icons
+
 Version 1.1.4
 - Include Magefan_Blog as theme dependency
 
